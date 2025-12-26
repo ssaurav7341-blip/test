@@ -1,0 +1,5 @@
+{
+  "name": "Copy of GitMind AI Repo Manager",
+  "description": "A high-performance GitHub repository explorer and editor powered by Gemini. Connect your repo using a Personal Access Token to browse files, edit code, and generate AI-powered commit messages.",
+  "requestFramePermissions": []
+}
